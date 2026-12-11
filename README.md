@@ -71,7 +71,3 @@ open dist/CommandCentral.app
 
 - All data stays local, as JSON in `~/Library/Application Support/CommandCentral/`. Nothing is sent anywhere, except the weather and earthquake lookups and any Discord message you choose to send.
 - Window titles and snips need Screen Recording permission; calendar events need Calendar access. Both are optional.
-
-## How it was built
-
-I built this with **Claude Code**: I steered feature by feature, tested each version on my own Mac, and pushed back when something felt slow or looked wrong. That feedback is what drove the 0.9 performance pass and the third rewrite of the snipping tool.
